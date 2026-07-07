@@ -132,7 +132,7 @@ bibtex
   title={Agent Harness Evaluation Framework},
   author={WanzhouLong},
   year={2026},
-  howpublished={\url{https://github.com/yourusername/agent_harness_evaluation}}
+  howpublished={\url{https://github.com/ChampLong29/AgentHarnessEvaluation}}
 }
 
 
